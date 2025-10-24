@@ -1,0 +1,330 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sabrina Carpenter - Official Page</title>
+
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&family=Pacifico&display=swap" rel="stylesheet">
+
+  <style>
+    body {
+      margin: 0;
+      font-family: "Poppins", sans-serif;
+      background-color: #fff8fc;
+      color: #333;
+    }
+
+    header {
+      background-color: #ffb6c1;
+      color: white;
+      text-align: center;
+      padding: 20px;
+      border-bottom: 4px solid #ff80ab;
+    }
+
+    header h1 {
+      font-family: "Pacifico", cursive;
+      font-size: 2.5rem;
+      margin: 0;
+      letter-spacing: 2px;
+    }
+
+    nav a {
+      color: white;
+      text-decoration: none;
+      margin: 0 10px;
+      font-weight: 500;
+      transition: color 0.3s;
+    }
+
+    nav a:hover {
+      color: #ffe6f0;
+    }
+
+    .banner {
+      text-align: center;
+      padding: 100px 20px;
+      color: white;
+      text-shadow: 2px 2px 8px rgba(0,0,0,0.5);
+    }
+
+    .about, .media, .achievements, .links, #songs, #message {
+      padding: 40px 20px;
+      text-align: center;
+    }
+
+    h2 {
+      color: #ff4081;
+      font-family: "Pacifico", cursive;
+      margin-bottom: 20px;
+    }
+
+    p, li, td, th {
+      font-family: "Poppins", sans-serif;
+    }
+
+    .albums-container {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 20px;
+    }
+
+    .album-card {
+      background-color: #fff;
+      border-radius: 15px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+      width: 180px;
+      transition: transform 0.3s;
+    }
+
+    /* Tambahan untuk font normal di bagian header dan banner */
+header h1,
+header nav a,
+.banner h2 {
+  font-family: "Poppins", sans-serif !important;
+  font-weight: 600;
+  letter-spacing: normal;
+}
+
+header h1 {
+  font-family: "Poppins", sans-serif;
+  font-size: 2.5rem;
+  margin: 0;
+  letter-spacing: 1px;
+  font-weight: 700;
+}
+
+
+
+    .album-card:hover {
+      transform: translateY(-5px);
+    }
+
+    .album-card img {
+      width: 100%;
+      border-radius: 15px 15px 0 0;
+    }
+
+    .album-card h3 {
+      font-size: 1rem;
+      margin: 10px 0 5px;
+      color: #ff4081;
+    }
+
+    table {
+      margin: 0 auto;
+      border-collapse: collapse;
+      width: 80%;
+      background-color: #fff;
+      border-radius: 10px;
+      overflow: hidden;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+    }
+
+    th {
+      background-color: #ff80ab;
+      color: white;
+      padding: 10px;
+    }
+
+    td {
+      padding: 10px;
+      border-bottom: 1px solid #ffd9e6;
+    }
+
+    .links a {
+      display: inline-block;
+      margin: 10px;
+      background-color: #ff80ab;
+      color: white;
+      padding: 10px 20px;
+      border-radius: 25px;
+      text-decoration: none;
+      transition: 0.3s;
+    }
+
+    .links a:hover {
+      background-color: #ff4081;
+    }
+
+    form {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 10px;
+      width: 80%;
+      max-width: 400px;
+      margin: auto;
+    }
+
+    input, textarea {
+      width: 100%;
+      padding: 10px;
+      border: 2px solid #ffd9e6;
+      border-radius: 10px;
+      font-family: "Poppins";
+    }
+
+    button {
+      background-color: #ff80ab;
+      color: white;
+      border: none;
+      padding: 10px 25px;
+      border-radius: 25px;
+      cursor: pointer;
+      font-weight: bold;
+      transition: background 0.3s;
+    }
+
+    button:hover {
+      background-color: #ff4081;
+    }
+
+    footer {
+      background-color: #ffb6c1;
+      color: white;
+      text-align: center;
+      padding: 20px;
+      border-top: 4px solid #ff80ab;
+      font-size: 0.9rem;
+    }
+
+    footer a {
+      color: white;
+      text-decoration: underline;
+    }
+
+/* Pastikan bullet hilang dan teks di tengah */
+.achievements ul {
+  list-style-type: none !important; /* Hapus titik */
+  padding-left: 0 !important;       /* Hilangkan jarak kiri */
+  margin: 0 auto;
+  text-align: center;
+}
+
+.achievements li {
+  display: block;
+  margin-bottom: 8px;
+}
+
+
+
+  </style>
+</head>
+
+<body>
+  <header>
+    <h1>Sabrina Carpenter</h1>
+    <nav>
+      <a href="#about">About</a>
+      <a href="#songs">Popular Songs</a>
+      <a href="#achievements">Achievements</a>
+      <a href="#message">Fan Message</a>
+    </nav>
+  </header>
+
+  <section class="banner" style="background: url('https://i.pinimg.com/1200x/45/09/e2/4509e20810a2ed1d71dc0b3b14d090ea.jpg') center/cover no-repeat;">
+    <h2>Sabrina Carpenter Official Page</h2>
+  </section>
+
+  <section id="about" class="about">
+    <h2>About Sabrina Carpenter</h2>
+    <p>
+      Sabrina Annlynn Carpenter is an American singer, songwriter, and actress. 
+      She began her career in the entertainment industry through the Disney series <i>Girl Meets World</i> before shifting her focus to music. 
+      Sabrina is known for her modern pop sound, distinctive vocals, and powerful lyrics. 
+      Her albums such as <i>emails i can’t send</i> and <i>Short n’ Sweet</i> have achieved major global success.
+    </p>
+  </section>
+
+  <section class="media">
+    <h2>Albums</h2>
+    <div class="albums-container">
+      <div class="album-card">
+        <img src="https://i.scdn.co/image/ab67616d0000b273700f7bf79c9f063ad0362bdf">
+        <h3>emails i can't send</h3>
+        <p>2022</p>
+      </div>
+      <div class="album-card">
+        <img src="https://i.scdn.co/image/ab67616d0000b273fd8d7a8d96871e791cb1f626">
+        <h3>Short n' Sweet</h3>
+        <p>2024</p>
+      </div>
+      <div class="album-card">
+        <img src="https://i.scdn.co/image/ab67616d0000b273b1863bf95557ea7f357c4947">
+        <h3>Man's Best Friend</h3>
+        <p>2025</p>
+      </div>
+      <div class="album-card">
+        <img src="https://i.scdn.co/image/ab67616d0000b27338b27a27cea311f34bb68eff">
+        <h3>Singular Act I</h3>
+        <p>2019</p>
+      </div>
+      <div class="album-card">
+        <img src="https://i.scdn.co/image/ab67616d0000b273f22e1263704f24cb504700ea">
+        <h3>Singular Act II</h3>
+        <p>2018</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="songs">
+    <h2>Popular Songs</h2>
+    <table>
+      <thead>
+        <tr>
+          <th>Num</th>
+          <th>Song title</th>
+          <th>Year</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr><td>1</td><td>Espresso</td><td>2024</td></tr>
+        <tr><td>2</td><td>Feather</td><td>2023</td></tr>
+        <tr><td>3</td><td>Nonsense</td><td>2023</td></tr>
+        <tr><td>4</td><td>Because I Liked a Boy</td><td>2023</td></tr>
+      </tbody>
+    </table>
+  </section>
+
+  <section id="achievements" class="achievements">
+    <h2>Achievements</h2>
+    <ul>
+      <li>Nominated for the MTV Video Music Awards 2024 in the “Best Pop” category.</li>
+      <li>Her song <i>“Espresso”</i> reached the top charts in over 20 countries.</li>
+      <li>Performed on the main stage at Coachella 2024.</li>
+      <li>Became a global ambassador for leading fashion brands such as Paco Rabanne.</li>
+    </ul>
+  </section>
+
+  <section class="links">
+    <h2>Find Sabrina Carpenter On</h2>
+    <a href="https://open.spotify.com/artist/74KM79TiuVKeVCqs8QtB0B" target="_blank">Spotify</a>
+    <a href="https://www.youtube.com/@SabrinaCarpenter" target="_blank">YouTube</a>
+    <a href="https://www.instagram.com/sabrinacarpenter/" target="_blank">Instagram</a>
+  </section>
+
+  <section id="message">
+    <h2>Send Your Message For Sabrina Carpenter</h2>
+    <form id="fanForm">
+      <input type="text" id="name" placeholder="Your name" required>
+      <input type="email" id="email" placeholder="Your Email" required>
+      <textarea id="messageBox" rows="5" placeholder="Write Your Message..." required></textarea>
+      <button type="submit">Submit</button>
+    </form>
+    <p id="responseMessage" style="margin-top:10px; color:#ff4081;"></p>
+  </section>
+
+  <footer>
+    <p>© 2025 Dibuat oleh Desvia Maharani Kurniawan.</p>
+    <p>Ikuti Sabrina Carpenter di 
+      <a href="https://www.instagram.com/sabrinacarpenter/" target="_blank">Instagram</a> • 
+      <a href="https://open.spotify.com/artist/74KM79TiuVKeVCqs8QtB0B" target="_blank">Spotify</a> • 
+      <a href="https://www.youtube.com/@SabrinaCarpenter" target="_blank">YouTube</a>
+    </p>
+  </footer>
+
+</body>
+</html>
